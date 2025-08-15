@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rayyan's Jokes Machine</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="theme-light"> <header>
+        <h1>Rayyan's Jokes Machine</h1>
+        <button id="themeToggleBtn" class="theme-toggle" title="Toggle Theme">
+            <i class="fas fa-moon"></i>
+        </button>
+    </header>
+
+    <main class="container">
+        <section class="controls">
+            <div class="category-selector">
+                <label for="category">Select Category:</label>
+                <select id="category">
+                    <option value="all">All Jokes</option>
+                    <option value="Funny">Funny</option>
+                    <option value="Doctor">Doctor</option>
+                    <option value="Programming">Programming</option>
+                    <option value="Gaming">Gaming</option>
+                </select>
+            </div>
+            <div class="search-favorites-group">
+                <input type="text" id="jokeSearchInput" placeholder="Search jokes..." aria-label="Search jokes">
+                <button id="newJokeBtn">New Joke</button>
+            </div>
+            <div class="joke-info">
+                <span id="jokeCount">0 Jokes</span>
+                <button id="viewFavoritesBtn" class="view-favorites-btn"><i class="fas fa-heart"></i> View Favorites</button>
+            </div>
+        </section>
+
+        <section class="joke-display" id="jokeDisplaySection"> <p id="jokeText" class="joke-text">
+                Click 'New Joke' or select a category to get started!
+            </p>
+            <div class="joke-actions">
+                <button id="copyJokeBtn" title="Copy Joke"><i class="fas fa-copy"></i> Copy</button>
+                <button id="listenJokeBtn" title="Listen to Joke"><i class="fas fa-volume-up"></i> Listen</button>
+                <button id="favoriteJokeBtn" title="Add to Favorites"><i class="far fa-heart"></i> Favorite</button>
+                <button id="shareJokeBtn" title="Share Text Joke"><i class="fas fa-share-alt"></i> Share Text</button>
+                <button id="shareImageBtn" title="Share Joke as Image"><i class="fas fa-image"></i> Share Image</button> </div>
+            <div class="joke-navigation"> <button id="prevJokeBtn" title="Previous Joke" disabled><i class="fas fa-arrow-left"></i> Previous</button>
+                <button id="nextJokeBtn" title="Next Joke" disabled>Next <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </section>
+
+        <section id="socialShareFallback" class="social-share-fallback" style="display: none;">
+            <h3>Share this joke:</h3>
+            <a id="whatsappShare" href="#" target="_blank" class="social-btn whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            <a id="twitterShare" href="#" target="_blank" class="social-btn twitter"><i class="fab fa-twitter"></i> Twitter</a>
+            <a id="emailShareFallback" href="#" target="_blank" class="social-btn email-btn"><i class="fas fa-envelope"></i> Email</a>
+            <button id="copyToClipboardFallback" class="social-btn copy-btn"><i class="fas fa-copy"></i> Copy Link</button>
+            <p class="share-info">
+                (For apps like Instagram/Snapchat, use your device's native share menu or **copy the joke/link and paste it**.)
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Rayyan's Jokes Machine</p>
+    </footer>
+
+    <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
